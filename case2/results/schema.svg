@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="942" height="1156" viewBox="0 0 942 1156" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474F"/></marker></defs>
+<rect width="942" height="1156" fill="#FFFFFF"/>
+<text x="40" y="34" font-size="20" font-weight="700" fill="#263238">Восстановленный процесс закупки: 1000 заявок, 8 вариантов</text>
+<text x="40" y="56" font-size="12" fill="#546E7A">Схема построена по журналу: блоки — активности, стрелки — наблюдаемые переходы, числа — сколько раз выполнен переход</text>
+<path d="M 384.0,330.0 L 384.0,392.0" fill="none" stroke="#37474F" stroke-width="4.7" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,172.0 L 384.0,234.0" fill="none" stroke="#37474F" stroke-width="4.5" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,488.0 L 384.0,550.0" fill="none" stroke="#37474F" stroke-width="4.4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,962.0 L 384.0,1024.0" fill="none" stroke="#37474F" stroke-width="4.4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,646.0 L 384.0,866.0" fill="none" stroke="#37474F" stroke-width="4.0" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,646.0 L 384.0,677.0 L 164.0,677.0 L 164.0,708.0" fill="none" stroke="#37474F" stroke-width="2.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 164.0,804.0 L 164.0,835.0 L 384.0,835.0 L 384.0,866.0" fill="none" stroke="#37474F" stroke-width="2.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,488.0 L 384.0,519.0 L 164.0,519.0 L 164.0,550.0" fill="none" stroke="#37474F" stroke-width="2.6" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 76.0,598.0 L 28.0,598.0 L 28.0,282.0 L 296.0,282.0" fill="none" stroke="#37474F" stroke-width="2.6" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,330.0 L 384.0,361.0 L 824.0,361.0 L 824.0,550.0" fill="none" stroke="#37474F" stroke-width="2.0" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,488.0 L 384.0,519.0 L 604.0,519.0 L 604.0,550.0" fill="none" stroke="#37474F" stroke-width="1.8" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M 384.0,488.0 L 384.0,519.0 L 824.0,519.0 L 824.0,550.0" fill="none" stroke="#37474F" stroke-width="1.7" marker-end="url(#arr)" stroke-linejoin="round"/>
+<rect x="296.0" y="76.0" width="176" height="96" rx="30" fill="#ECEFF1" stroke="#1B5E20" stroke-width="2.6"/>
+<text x="384.0" y="103.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Регистрация</text>
+<text x="384.0" y="120.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">заявки</text>
+<text x="384.0" y="141.0" font-size="12" text-anchor="middle" fill="#455A64">начало · система</text>
+<text x="384.0" y="156.0" font-size="12" text-anchor="middle" fill="#455A64">в 1 000 заявках (100,0 %)</text>
+<rect x="296.0" y="234.0" width="176" height="96" rx="8" fill="#DCEBFA" stroke="#455A64" stroke-width="1.4"/>
+<text x="384.0" y="254.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Первичная</text>
+<text x="384.0" y="271.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">проверка</text>
+<text x="384.0" y="292.0" font-size="12" text-anchor="middle" fill="#455A64">специалист</text>
+<text x="384.0" y="307.0" font-size="12" text-anchor="middle" fill="#455A64">в 1 000 заявках (100,0 %)</text>
+<text x="384.0" y="321.0" font-size="12" text-anchor="middle" fill="#455A64">выполнений: 1 174</text>
+<rect x="296.0" y="392.0" width="176" height="96" rx="8" fill="#DDF3E3" stroke="#455A64" stroke-width="1.4"/>
+<text x="384.0" y="412.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Согласование</text>
+<text x="384.0" y="429.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">руководителем</text>
+<text x="384.0" y="450.0" font-size="12" text-anchor="middle" fill="#455A64">руководитель</text>
+<text x="384.0" y="465.0" font-size="12" text-anchor="middle" fill="#455A64">в 955 заявках (95,5 %)</text>
+<text x="384.0" y="479.0" font-size="12" text-anchor="middle" fill="#455A64">выполнений: 1 129</text>
+<rect x="76.0" y="550.0" width="176" height="96" rx="8" fill="#FFF6C9" stroke="#455A64" stroke-width="1.4"/>
+<text x="164.0" y="578.5" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Доработка заявки</text>
+<text x="164.0" y="599.5" font-size="12" text-anchor="middle" fill="#455A64">заявитель</text>
+<text x="164.0" y="614.5" font-size="12" text-anchor="middle" fill="#455A64">в 156 заявках (15,6 %)</text>
+<text x="164.0" y="628.5" font-size="12" text-anchor="middle" fill="#455A64">выполнений: 174</text>
+<rect x="296.0" y="550.0" width="176" height="96" rx="8" fill="#FDEBD3" stroke="#455A64" stroke-width="1.4"/>
+<text x="384.0" y="585.5" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Проверка бюджета</text>
+<text x="384.0" y="606.5" font-size="12" text-anchor="middle" fill="#455A64">финансист</text>
+<text x="384.0" y="621.5" font-size="12" text-anchor="middle" fill="#455A64">в 911 заявках (91,1 %)</text>
+<rect x="296.0" y="866.0" width="176" height="96" rx="8" fill="#D5F0EF" stroke="#455A64" stroke-width="1.4"/>
+<text x="384.0" y="893.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Исполнение</text>
+<text x="384.0" y="910.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">закупки</text>
+<text x="384.0" y="931.0" font-size="12" text-anchor="middle" fill="#455A64">закупщик</text>
+<text x="384.0" y="946.0" font-size="12" text-anchor="middle" fill="#455A64">в 911 заявках (91,1 %)</text>
+<rect x="296.0" y="1024.0" width="176" height="96" rx="30" fill="#C8E6C9" stroke="#455A64" stroke-width="2.6"/>
+<text x="384.0" y="1059.5" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Заявка выполнена</text>
+<text x="384.0" y="1080.5" font-size="12" text-anchor="middle" fill="#455A64">окончание</text>
+<text x="384.0" y="1095.5" font-size="12" text-anchor="middle" fill="#455A64">911 заявок (91,1 %)</text>
+<rect x="516.0" y="550.0" width="176" height="96" rx="30" fill="#FFE0B2" stroke="#455A64" stroke-width="2.6"/>
+<text x="604.0" y="585.5" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Заявка отменена</text>
+<text x="604.0" y="606.5" font-size="12" text-anchor="middle" fill="#455A64">окончание</text>
+<text x="604.0" y="621.5" font-size="12" text-anchor="middle" fill="#455A64">26 заявок (2,6 %)</text>
+<rect x="76.0" y="708.0" width="176" height="96" rx="8" fill="#EBDDF6" stroke="#455A64" stroke-width="1.4"/>
+<text x="164.0" y="735.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Дополнительное</text>
+<text x="164.0" y="752.0" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">согласование</text>
+<text x="164.0" y="773.0" font-size="12" text-anchor="middle" fill="#455A64">директор</text>
+<text x="164.0" y="788.0" font-size="12" text-anchor="middle" fill="#455A64">в 209 заявках (20,9 %)</text>
+<rect x="736.0" y="550.0" width="176" height="96" rx="30" fill="#FFCDD2" stroke="#455A64" stroke-width="2.6"/>
+<text x="824.0" y="585.5" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Заявка отклонена</text>
+<text x="824.0" y="606.5" font-size="12" text-anchor="middle" fill="#455A64">окончание</text>
+<text x="824.0" y="621.5" font-size="12" text-anchor="middle" fill="#455A64">63 заявок (6,3 %)</text>
+<rect x="392.0" y="362.9" width="100.4" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="394.0" y="375.9" font-size="12" text-anchor="start" fill="#263238">принято · 1129</text>
+<rect x="392.0" y="204.9" width="34.4" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="394.0" y="217.9" font-size="12" text-anchor="start" fill="#263238">1000</text>
+<rect x="392.0" y="520.9" width="93.8" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="394.0" y="533.9" font-size="12" text-anchor="start" fill="#263238">принято · 911</text>
+<rect x="392.0" y="994.9" width="93.8" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="394.0" y="1007.9" font-size="12" text-anchor="start" fill="#263238">принято · 911</text>
+<rect x="392.0" y="668.0" width="107.0" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="394.0" y="681.0" font-size="12" text-anchor="start" fill="#263238">&lt; 150 000 · 702</text>
+<rect x="170.0" y="658.0" width="107.0" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="172.0" y="671.0" font-size="12" text-anchor="start" fill="#263238">≥ 150 000 · 209</text>
+<rect x="280.2" y="816.0" width="93.8" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="376.0" y="829.0" font-size="12" text-anchor="end" fill="#263238">принято · 209</text>
+<rect x="170.0" y="500.0" width="93.8" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="172.0" y="513.0" font-size="12" text-anchor="start" fill="#263238">возврат · 174</text>
+<rect x="139.4" y="263.0" width="146.6" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="288.0" y="276.0" font-size="12" text-anchor="end" fill="#263238">после доработки · 174</text>
+<rect x="740.0" y="342.0" width="74.0" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="816.0" y="355.0" font-size="12" text-anchor="end" fill="#263238">отказ · 45</text>
+<rect x="513.4" y="500.0" width="80.6" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="596.0" y="513.0" font-size="12" text-anchor="end" fill="#263238">отмена · 26</text>
+<rect x="740.0" y="500.0" width="74.0" height="17" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="816.0" y="513.0" font-size="12" text-anchor="end" fill="#263238">отказ · 18</text>
+<g transform="translate(552.0,828.0)">
+<rect width="360" height="292" rx="8" fill="#FAFAFA" stroke="#B0BEC5"/>
+<text x="14" y="24" font-size="14" font-weight="700" fill="#263238">Обозначения</text>
+<text x="14" y="44" font-size="12" fill="#263238">Блок — действие, цвет — роль исполнителя:</text>
+<rect x="14" y="52" width="22" height="14" rx="3" fill="#ECEFF1" stroke="#455A64"/>
+<text x="46" y="64" font-size="12" fill="#263238">система</text>
+<rect x="14" y="72" width="22" height="14" rx="3" fill="#DCEBFA" stroke="#455A64"/>
+<text x="46" y="84" font-size="12" fill="#263238">специалист</text>
+<rect x="14" y="92" width="22" height="14" rx="3" fill="#DDF3E3" stroke="#455A64"/>
+<text x="46" y="104" font-size="12" fill="#263238">руководитель</text>
+<rect x="14" y="112" width="22" height="14" rx="3" fill="#FFF6C9" stroke="#455A64"/>
+<text x="46" y="124" font-size="12" fill="#263238">заявитель</text>
+<rect x="14" y="132" width="22" height="14" rx="3" fill="#FDEBD3" stroke="#455A64"/>
+<text x="46" y="144" font-size="12" fill="#263238">финансист</text>
+<rect x="14" y="152" width="22" height="14" rx="3" fill="#D5F0EF" stroke="#455A64"/>
+<text x="46" y="164" font-size="12" fill="#263238">закупщик</text>
+<rect x="14" y="172" width="22" height="14" rx="3" fill="#EBDDF6" stroke="#455A64"/>
+<text x="46" y="184" font-size="12" fill="#263238">директор</text>
+<rect x="14" y="192" width="22" height="14" rx="7" fill="#C8E6C9" stroke="#1B5E20" stroke-width="2"/>
+<text x="46" y="204" font-size="12" fill="#263238">овал — начало или окончание процесса</text>
+<text x="14" y="230" font-size="12" fill="#263238">Число у стрелки — сколько раз выполнен переход,</text>
+<text x="14" y="246" font-size="12" fill="#263238">слово рядом — результат действия или условие по сумме.</text>
+<text x="14" y="262" font-size="12" fill="#263238">Чем толще стрелка, тем чаще переход. Несколько стрелок</text>
+<text x="14" y="278" font-size="12" fill="#263238">из одного блока — развилка: выбирается один исход.</text>
+</g>
+</svg>
