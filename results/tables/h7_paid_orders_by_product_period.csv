@@ -1,0 +1,16 @@
+product_name,months,PaidOrders,Share_%
+Lite,1.0,41583,87.47
+Silver,1.0,5050,10.62
+Gold,1.0,434,0.91
+Silver,6.0,206,0.43
+Silver,12.0,116,0.24
+Diamond,1.0,56,0.12
+Lite,6.0,32,0.07
+Gold,6.0,22,0.05
+Silver,24.0,18,0.04
+Gold,12.0,10,0.02
+Lite,12.0,5,0.01
+Gold,24.0,4,0.01
+Diamond,12.0,2,0.0
+Diamond,24.0,1,0.0
+Diamond,6.0,1,0.0

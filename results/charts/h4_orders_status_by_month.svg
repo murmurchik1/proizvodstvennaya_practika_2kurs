@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="820" height="420" fill="#FFFFFF"/>
+<text x="78" y="28" font-size="17" font-weight="700" fill="#263238">Статусы заказов по месяцам</text>
+<text x="78" y="48" font-size="12" fill="#546E7A">% заказов месяца</text>
+<line x1="78" y1="358.0" x2="796" y2="358.0" stroke="#E0E6EA"/>
+<text x="70" y="362.0" font-size="11" text-anchor="end" fill="#546E7A">0 %</text>
+<line x1="78" y1="298.0" x2="796" y2="298.0" stroke="#E0E6EA"/>
+<text x="70" y="302.0" font-size="11" text-anchor="end" fill="#546E7A">16 %</text>
+<line x1="78" y1="238.0" x2="796" y2="238.0" stroke="#E0E6EA"/>
+<text x="70" y="242.0" font-size="11" text-anchor="end" fill="#546E7A">32 %</text>
+<line x1="78" y1="178.0" x2="796" y2="178.0" stroke="#E0E6EA"/>
+<text x="70" y="182.0" font-size="11" text-anchor="end" fill="#546E7A">48 %</text>
+<line x1="78" y1="118.0" x2="796" y2="118.0" stroke="#E0E6EA"/>
+<text x="70" y="122.0" font-size="11" text-anchor="end" fill="#546E7A">64 %</text>
+<line x1="78" y1="58.0" x2="796" y2="58.0" stroke="#E0E6EA"/>
+<text x="70" y="62.0" font-size="11" text-anchor="end" fill="#546E7A">80 %</text>
+<line x1="78.0" y1="358" x2="78.0" y2="363" stroke="#90A4AE"/>
+<text x="78.0" y="378" font-size="11" text-anchor="middle" fill="#546E7A">07.25</text>
+<line x1="129.3" y1="358" x2="129.3" y2="363" stroke="#90A4AE"/>
+<text x="129.3" y="378" font-size="11" text-anchor="middle" fill="#546E7A">08.25</text>
+<line x1="180.6" y1="358" x2="180.6" y2="363" stroke="#90A4AE"/>
+<text x="180.6" y="378" font-size="11" text-anchor="middle" fill="#546E7A">09.25</text>
+<line x1="231.9" y1="358" x2="231.9" y2="363" stroke="#90A4AE"/>
+<text x="231.9" y="378" font-size="11" text-anchor="middle" fill="#546E7A">10.25</text>
+<line x1="283.1" y1="358" x2="283.1" y2="363" stroke="#90A4AE"/>
+<text x="283.1" y="378" font-size="11" text-anchor="middle" fill="#546E7A">11.25</text>
+<line x1="334.4" y1="358" x2="334.4" y2="363" stroke="#90A4AE"/>
+<text x="334.4" y="378" font-size="11" text-anchor="middle" fill="#546E7A">12.25</text>
+<line x1="385.7" y1="358" x2="385.7" y2="363" stroke="#90A4AE"/>
+<text x="385.7" y="378" font-size="11" text-anchor="middle" fill="#546E7A">01.26</text>
+<line x1="437.0" y1="358" x2="437.0" y2="363" stroke="#90A4AE"/>
+<text x="437.0" y="378" font-size="11" text-anchor="middle" fill="#546E7A">02.26</text>
+<line x1="488.3" y1="358" x2="488.3" y2="363" stroke="#90A4AE"/>
+<text x="488.3" y="378" font-size="11" text-anchor="middle" fill="#546E7A">03.26</text>
+<line x1="539.6" y1="358" x2="539.6" y2="363" stroke="#90A4AE"/>
+<text x="539.6" y="378" font-size="11" text-anchor="middle" fill="#546E7A">04.26</text>
+<line x1="590.9" y1="358" x2="590.9" y2="363" stroke="#90A4AE"/>
+<text x="590.9" y="378" font-size="11" text-anchor="middle" fill="#546E7A">05.26</text>
+<line x1="642.1" y1="358" x2="642.1" y2="363" stroke="#90A4AE"/>
+<text x="642.1" y="378" font-size="11" text-anchor="middle" fill="#546E7A">06.26</text>
+<line x1="693.4" y1="358" x2="693.4" y2="363" stroke="#90A4AE"/>
+<text x="693.4" y="378" font-size="11" text-anchor="middle" fill="#546E7A">07.26</text>
+<line x1="744.7" y1="358" x2="744.7" y2="363" stroke="#90A4AE"/>
+<text x="744.7" y="378" font-size="11" text-anchor="middle" fill="#546E7A">08.26</text>
+<line x1="796.0" y1="358" x2="796.0" y2="363" stroke="#90A4AE"/>
+<text x="796.0" y="378" font-size="11" text-anchor="middle" fill="#546E7A">09.26</text>
+<polyline points="78.0,155.4 129.3,149.9 180.6,140.4 231.9,144.2 283.1,151.8 334.4,163.1 385.7,180.4 437.0,168.0 488.3,146.5 539.6,129.2 590.9,173.5 642.1,226.5 693.4,151.8 744.7,155.9 796.0,151.9" fill="none" stroke="#4C78A8" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="90" y="66" width="16" height="4" fill="#4C78A8"/>
+<text x="114" y="72" font-size="12" fill="#263238">Оплачены</text>
+<polyline points="78.0,186.6 129.3,191.2 180.6,201.6 231.9,197.6 283.1,213.2 334.4,186.9 385.7,174.8 437.0,175.4 488.3,197.3 539.6,215.2 590.9,228.3 642.1,288.3 693.4,196.9 744.7,191.5 796.0,197.1" fill="none" stroke="#F58518" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="90" y="86" width="16" height="4" fill="#F58518"/>
+<text x="114" y="92" font-size="12" fill="#263238">Неуспешны</text>
+<polyline points="78.0,357.0 129.3,357.8 180.6,357.0 231.9,357.1 283.1,334.0 334.4,349.0 385.7,343.8 437.0,355.6 488.3,355.2 539.6,354.5 590.9,297.1 642.1,184.2 693.4,350.4 744.7,351.6 796.0,350.1" fill="none" stroke="#54A24B" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="90" y="106" width="16" height="4" fill="#54A24B"/>
+<text x="114" y="112" font-size="12" fill="#263238">В ожидании</text>
+<line x1="78" y1="358" x2="796" y2="358" stroke="#90A4AE"/>
+</svg>

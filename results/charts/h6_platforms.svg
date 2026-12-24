@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="820" height="420" fill="#FFFFFF"/>
+<text x="78" y="28" font-size="17" font-weight="700" fill="#263238">Доля купивших подписку по платформам</text>
+<text x="78" y="48" font-size="12" fill="#546E7A">% клиентов платформы</text>
+<line x1="78" y1="331.0" x2="796" y2="331.0" stroke="#E0E6EA"/>
+<text x="70" y="335.0" font-size="11" text-anchor="end" fill="#546E7A">0</text>
+<line x1="78" y1="276.4" x2="796" y2="276.4" stroke="#E0E6EA"/>
+<text x="70" y="280.4" font-size="11" text-anchor="end" fill="#546E7A">1.5</text>
+<line x1="78" y1="221.8" x2="796" y2="221.8" stroke="#E0E6EA"/>
+<text x="70" y="225.8" font-size="11" text-anchor="end" fill="#546E7A">3</text>
+<line x1="78" y1="167.2" x2="796" y2="167.2" stroke="#E0E6EA"/>
+<text x="70" y="171.2" font-size="11" text-anchor="end" fill="#546E7A">4.5</text>
+<line x1="78" y1="112.6" x2="796" y2="112.6" stroke="#E0E6EA"/>
+<text x="70" y="116.6" font-size="11" text-anchor="end" fill="#546E7A">6</text>
+<line x1="78" y1="58.0" x2="796" y2="58.0" stroke="#E0E6EA"/>
+<text x="70" y="62.0" font-size="11" text-anchor="end" fill="#546E7A">7.5</text>
+<rect x="100.7" y="243.3" width="74.2" height="87.7" fill="#4C78A8" rx="2"/>
+<text x="137.8" y="237.3" font-size="12" text-anchor="middle" fill="#263238">2.4 %</text>
+<text x="137.8" y="349" font-size="12" text-anchor="middle" fill="#263238">Android</text>
+<rect x="220.4" y="234.2" width="74.2" height="96.8" fill="#F58518" rx="2"/>
+<text x="257.5" y="228.2" font-size="12" text-anchor="middle" fill="#263238">2.7 %</text>
+<text x="257.5" y="349" font-size="12" text-anchor="middle" fill="#263238">Huawei/Honor</text>
+<rect x="340.1" y="202.1" width="74.2" height="128.9" fill="#54A24B" rx="2"/>
+<text x="377.2" y="196.1" font-size="12" text-anchor="middle" fill="#263238">3.5 %</text>
+<text x="377.2" y="349" font-size="12" text-anchor="middle" fill="#263238">iOS</text>
+<rect x="459.7" y="98.8" width="74.2" height="232.2" fill="#E45756" rx="2"/>
+<text x="496.8" y="92.8" font-size="12" text-anchor="middle" fill="#263238">6.4 %</text>
+<text x="496.8" y="349" font-size="12" text-anchor="middle" fill="#263238">Компьютер</text>
+<rect x="579.4" y="157.4" width="74.2" height="173.6" fill="#72B7B2" rx="2"/>
+<text x="616.5" y="151.4" font-size="12" text-anchor="middle" fill="#263238">4.8 %</text>
+<text x="616.5" y="349" font-size="12" text-anchor="middle" fill="#263238">Веб и</text>
+<text x="616.5" y="364" font-size="12" text-anchor="middle" fill="#263238">расширения</text>
+<text x="616.5" y="379" font-size="12" text-anchor="middle" fill="#263238">браузера</text>
+<rect x="699.1" y="158.5" width="74.2" height="172.5" fill="#B279A2" rx="2"/>
+<text x="736.2" y="152.5" font-size="12" text-anchor="middle" fill="#263238">4.7 %</text>
+<text x="736.2" y="349" font-size="12" text-anchor="middle" fill="#263238">Android TV</text>
+<line x1="78" y1="331" x2="796" y2="331" stroke="#90A4AE"/>
+</svg>

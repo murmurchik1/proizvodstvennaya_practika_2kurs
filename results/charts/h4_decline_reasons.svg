@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="346" viewBox="0 0 820 346" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif">
+<rect width="820" height="346" fill="#FFFFFF"/>
+<text x="20" y="28" font-size="17" font-weight="700" fill="#263238">Причины отказа платёжной системы</text>
+<text x="20" y="48" font-size="12" fill="#546E7A">% транзакций с известной причиной</text>
+<text x="240" y="76.0" font-size="12" text-anchor="end" fill="#263238">insufficient_funds</text>
+<rect x="250" y="64" width="414.6" height="22" fill="#E45756" rx="2"/>
+<text x="670.6" y="80" font-size="12" fill="#263238">82.9 %</text>
+<text x="240" y="114.0" font-size="12" text-anchor="end" fill="#263238">permission_revoked</text>
+<rect x="250" y="102" width="46.2" height="22" fill="#E45756" rx="2"/>
+<text x="302.2" y="118" font-size="12" fill="#263238">9.2 %</text>
+<text x="240" y="152.0" font-size="12" text-anchor="end" fill="#263238">general_decline</text>
+<rect x="250" y="140" width="20.9" height="22" fill="#E45756" rx="2"/>
+<text x="276.9" y="156" font-size="12" fill="#263238">4.2 %</text>
+<text x="240" y="190.0" font-size="12" text-anchor="end" fill="#263238">payment_method_restricted</text>
+<rect x="250" y="178" width="7.3" height="22" fill="#E45756" rx="2"/>
+<text x="263.3" y="194" font-size="12" fill="#263238">1.5 %</text>
+<text x="240" y="228.0" font-size="12" text-anchor="end" fill="#263238">payment_method_limit_exceeded</text>
+<rect x="250" y="216" width="5.2" height="22" fill="#E45756" rx="2"/>
+<text x="261.2" y="232" font-size="12" fill="#263238">1.0 %</text>
+<text x="240" y="266.0" font-size="12" text-anchor="end" fill="#263238">call_issuer</text>
+<rect x="250" y="254" width="4.4" height="22" fill="#E45756" rx="2"/>
+<text x="260.4" y="270" font-size="12" fill="#263238">0.9 %</text>
+<text x="240" y="304.0" font-size="12" text-anchor="end" fill="#263238">issuer_unavailable</text>
+<rect x="250" y="292" width="0.7" height="22" fill="#E45756" rx="2"/>
+<text x="256.6" y="308" font-size="12" fill="#263238">0.1 %</text>
+<line x1="250" y1="60" x2="250" y2="326" stroke="#90A4AE"/>
+</svg>
